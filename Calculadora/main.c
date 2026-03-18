@@ -7,7 +7,7 @@ int main()
     char op, op2;
 
     printf("Selecciona una opcion\n");
-    printF("1. Operaciones con enteros\n");
+    printf("1. Operaciones con enteros\n");
     printf("2. Operaciones con reales\n");
 
     scanf("%c", &op);
@@ -22,7 +22,7 @@ int main()
 
     scanf("%c", &op2);
 
-    if (op == "1"){
+    if (op == '1'){
         printf("Ingresa los dos numeros a operar\n");
         scanf("%d %d", &a, &b);
         switch (op2)
@@ -54,7 +54,7 @@ int main()
         printf("El resultado es %d\n", c);
     }
 
-    if (op == "2"){
+    if (op == '2'){
         printf("Ingresa los dos numeros a operar\n");
         scanf("%f %f", &f, &g);
         switch (op2)
